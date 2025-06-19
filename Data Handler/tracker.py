@@ -140,6 +140,8 @@ def income_data(cursor, connection, user_id):
 
         # Validate date format
         from datetime import datetime
+import utils.transport
+import utils.session
         try:
             datetime.strptime(date, "%Y-%m-%d")
         except ValueError:
